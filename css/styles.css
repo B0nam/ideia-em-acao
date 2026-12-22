@@ -132,8 +132,8 @@ main>section.hero,main>section.hero-co{border-top:0}
 /* local */
 .local h2{max-width:20ch}
 .mapbox{position:relative;margin-top:40px;height:clamp(420px,52vw,540px);overflow:hidden;background:var(--soft);border-radius:var(--r);border:1px solid var(--rule)}
-.mapbox iframe{position:absolute;left:0;top:-170px;width:100%;height:calc(100% + 170px);border:0;filter:grayscale(1) contrast(1.05) brightness(1.03)}
-.mapbox::after{content:"";position:absolute;inset:0;background:var(--indigo);mix-blend-mode:multiply;opacity:.14;pointer-events:none}
+.mapbox iframe{position:absolute;left:0;top:-170px;width:100%;height:calc(100% + 170px);border:0;filter:saturate(.9) brightness(1.02)}
+.mapbox::after{display:none}
 .mapcard{position:absolute;z-index:2;left:clamp(14px,3vw,32px);top:clamp(14px,3vw,32px);width:min(340px,calc(100% - 28px));background:#fff;padding:24px;border-radius:var(--r);box-shadow:0 1px 0 var(--rule),0 12px 32px -12px rgba(11,13,38,.28)}
 .mapcard img{height:34px;width:auto;margin-bottom:16px}
 .mapcard .addr{margin:0;font:600 1.2rem/1.35 var(--display);letter-spacing:-.01em}

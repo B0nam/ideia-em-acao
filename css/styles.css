@@ -149,9 +149,11 @@ main>section.hero,main>section.hero-co{border-top:0}
 .pessoa:hover .foto img{transform:scale(1.03)}
 .pessoa figcaption{margin-top:14px;display:grid;gap:2px;text-align:center}
 .pessoa strong{font:700 1rem/1.25 var(--display);letter-spacing:-.01em}
-.pessoa a,.pessoa .ph-link{font-size:.88rem;color:var(--indigo);font-weight:600;justify-self:center;background:linear-gradient(var(--indigo),var(--indigo)) 0 100%/0 2px no-repeat;transition:background-size .2s;padding-bottom:1px;text-decoration:none}
+.pessoa a{display:inline-flex;align-items:center;gap:6px;justify-self:center;font-size:.9rem;color:var(--indigo);font-weight:600;text-decoration:none;background:linear-gradient(var(--indigo),var(--indigo)) 0 100%/0 2px no-repeat;transition:background-size .2s;padding-bottom:1px}
 .pessoa a:hover{background-size:100% 2px}
-.pessoa .ph-link{color:var(--muted);font-weight:500}
+.pessoa a svg{flex:none;transition:transform .2s}
+.pessoa a:hover svg{transform:translate(2px,-2px)}
+.pessoa a.ph{cursor:default}
 .more-link{margin-top:32px}
 @media(max-width:1000px){.people{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.logos{grid-template-columns:repeat(2,1fr)}}

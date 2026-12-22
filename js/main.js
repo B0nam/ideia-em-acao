@@ -44,12 +44,16 @@
   if (pg) {
     pg.innerHTML = C.pessoas.map(p => {
       const foto = p.foto || "assets/placeholders/foto-pessoa.png";
+      const ICONE = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>';
+      const rotulo = p.rede || "Link";
       const link = p.url
-        ? `<a href="${p.url}" target="_blank" rel="noopener">${p.rede}</a>`
-        : `<span class="ph-link">${p.rede}</span>`;
+        ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ${rotulo} de ${p.nome} em uma nova aba">${rotulo}${ICONE}</a>`
+        : `<a href="#" class="ph" aria-disabled="true" tabindex="-1">${rotulo}${ICONE}</a>`;
       return `<figure class="pessoa"><div class="foto"><img src="${foto}" alt="${p.nome}" width="240" height="240" loading="lazy"></div><figcaption><strong>${p.nome}</strong>${link}</figcaption></figure>`;
     }).join("");
   }
+
+  document.querySelectorAll(".pessoa a.ph").forEach(a => a.addEventListener("click", e => e.preventDefault()));
 
   const passados = document.getElementById("past");
   if (passados) {

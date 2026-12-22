@@ -123,14 +123,14 @@ window.CONTENT = {
       contato: { whatsapp: null, instagram: null, site: null }, // TODO: whatsapp só dígitos com DDI, ex. 5544999999999
     },
   ],
-  // Pessoas do núcleo: placeholders. url pode ser Instagram, LinkedIn ou qualquer link; rede é o rótulo exibido.
+  // Pessoas do núcleo: placeholders. url é o link (Instagram, LinkedIn ou qualquer outro) e abre em nova aba; rede é opcional e troca o texto "Link".
   pessoas: [
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
-    { nome: "Nome da pessoa", rede: "Instagram ou LinkedIn", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
+    { nome: "Nome da pessoa", url: null, foto: null },
   ],
   // Identidade vista no pôster do evento de 01/12: índigo, verde-limão, creme, tipografia Poppins.
   // O logo é um traço roxo/azul de lâmpada com 3 pessoas; parceiros: ACIM (azul/petróleo) e Empreender (verde).

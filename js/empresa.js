@@ -48,6 +48,6 @@
   });
 
   $("co-outras").innerHTML = C.empresas.filter(x => x.id !== e.id).slice(0, 3).map(x =>
-    `<a class="co" href="empresa.html?e=${x.id}"><span class="co-logo"><img src="https://placehold.co/320x160/FFFFFF/9AA0C0?text=Logo" alt="" width="320" height="160" loading="lazy"></span><strong>${esc(x.nome)}</strong><small>${esc(x.segmento)}</small><span class="co-more">${x.servicos.length} serviços</span></a>`
+    `<a class="co" href="empresa.html?e=${x.id}"><span class="co-logo"><img src="assets/placeholders/logo-empresa.png" alt="" width="320" height="160" loading="lazy"></span><strong>${esc(x.nome)}</strong><small>${esc(x.segmento)}</small><span class="co-more">${x.servicos.length} serviços</span></a>`
   ).join("");
 })();

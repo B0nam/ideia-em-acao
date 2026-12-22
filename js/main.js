@@ -32,7 +32,7 @@
   if (grid) {
     grid.innerHTML = C.empresas.map(e =>
       `<a class="co" href="empresa.html?e=${e.id}">
-        <span class="co-logo"><img src="https://placehold.co/320x160/FFFFFF/9AA0C0?text=Logo" alt="" width="320" height="160" loading="lazy"></span>
+        <span class="co-logo"><img src="assets/placeholders/logo-empresa.png" alt="" width="320" height="160" loading="lazy"></span>
         <strong>${e.nome}</strong>
         <small>${e.segmento}</small>
         <span class="co-more">${e.servicos.length} serviços</span>
@@ -42,7 +42,7 @@
   const pg = document.getElementById("people-grid");
   if (pg) {
     pg.innerHTML = C.pessoas.map(p => {
-      const foto = p.foto || "https://placehold.co/240x240/EEF0FF/2727D6?text=Foto";
+      const foto = p.foto || "assets/placeholders/foto-pessoa.png";
       const link = p.url
         ? `<a href="${p.url}" target="_blank" rel="noopener">${p.rede}</a>`
         : `<span class="ph-link">${p.rede}</span>`;

@@ -14,7 +14,6 @@ window.CONTENT = {
     regra: "Uma quarta-feira por mês (3ª semana), das 19h às 21h",
     horario: "19h às 21h",
     local: "ACIM Maringá",
-    auditorio: "Auditório Ângelo Planas",
     endereco: null, // TODO: endereço completo para o mapa
     cidade: "Maringá, PR",
   },

@@ -1,0 +1,5 @@
+# estado de ferramentas locais
+.impeccable/
+# fotos baixadas do Instagram (não usadas no site; contêm pessoas) e referências
+assets/img/post-*.jpg
+assets/ref/

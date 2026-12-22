@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Núcleo Ideia em Ação | ACIM Maringá</title>
+<meta name="description" content="Núcleo de empreendedores da ACIM Maringá. Encontros mensais às quartas-feiras, das 19h às 21h, na ACIM Maringá, para testar, conectar e escalar ideias juntos.">
+<meta property="og:title" content="Núcleo Ideia em Ação | ACIM Maringá">
+<meta property="og:description" content="Testar, conectar e escalar juntos. Encontros mensais às quartas, das 19h às 21h, na ACIM Maringá.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="site-header"></header>
+
+<main id="topo">
+
+  <section class="hero">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <button class="pause" id="pause" type="button" aria-pressed="false">Pausar animação</button>
+    <div class="hero-main">
+      <div class="wrap">
+        <h1>Tire sua ideia da gaveta com quem empreende em Maringá.</h1>
+        <p class="lead">Uma quarta-feira por mês, das 19h às 21h, empreendedores se reúnem na ACIM Maringá, dentro do Programa Empreender, para validar ideias, trocar experiência e crescer em rede.</p>
+        <div class="actions">
+          <a class="btn btn-primary" data-inscricao href="#">Garantir minha vaga</a>
+          <a class="btn btn-ghost" href="#encontros">Ver próximo encontro</a>
+        </div>
+        <p class="by"><img src="assets/img/logo-acim.webp" alt="ACIM Maringá" width="73" height="30"><span>Uma iniciativa da <strong>ACIM Maringá</strong></span></p>
+      </div>
+    </div>
+    <div class="strip">
+      <div class="wrap">
+        <div class="cell"><small>Próximo encontro</small><strong>Quarta, <span id="next-date">…</span> de <span id="next-year"></span></strong></div>
+        <div class="cell"><small>Quando</small><strong>Quartas, 19h às 21h</strong></div>
+        <div class="cell"><small>Onde</small><strong>ACIM Maringá</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="acim" id="acim">
+    <div class="wrap">
+      <div class="acim-logos">
+        <a href="https://www.acim.com.br" target="_blank" rel="noopener" aria-label="Site da ACIM Maringá"><img src="assets/img/logo-acim.webp" alt="ACIM Maringá" width="173" height="70"></a>
+        <a href="https://www.acim.com.br" target="_blank" rel="noopener" aria-label="Programa Empreender, da ACIM"><img src="assets/img/logo-empreender.webp" alt="Programa Empreender" width="382" height="103"></a>
+      </div>
+      <div>
+        <h2>Um núcleo da casa do empreendedor de Maringá.</h2>
+        <p class="lead">O Ideia em Ação faz parte do Programa Empreender, da Associação Comercial e Empresarial de Maringá (ACIM). A entidade nasceu em 1953 e reúne mais de 5 mil associados, o que dá ao núcleo rede, estrutura e credibilidade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="wrap split">
+      <div class="photo">
+        <img src="https://placehold.co/800x1000/EEF0FF/2727D6?text=Foto+do+grupo" alt="Membros do núcleo reunidos na ACIM Maringá" width="800" height="1000" loading="lazy">
+      </div>
+      <div>
+        <h2>Empreender não precisa ser uma jornada solitária.</h2>
+        <p class="lead">O Núcleo Ideia em Ação nasceu dentro do Programa Empreender da ACIM para ser o ponto de encontro de quem quer transformar intenção em operação.</p>
+        <div class="pilares">
+          <div><h3>Experiência compartilhada</h3><p>Seu desafio de hoje pode ser a solução que outro membro já validou ontem.</p></div>
+          <div><h3>Troca real</h3><p>Um ambiente seguro para expor dores e celebrar conquistas, sem julgamentos.</p></div>
+          <div><h3>Crescimento mútuo</h3><p>Ferramentas, automações e networking estratégico dentro da rede ACIM.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo">
+    <div class="wrap">
+      <h2>Do papel à operação, em três movimentos.</h2>
+      <div class="passos">
+        <div class="passo"><span class="w">Testar</span><p>Comece com uma tábua de madeira: valide a demanda antes de construir a ponte inteira.</p></div>
+        <div class="passo"><span class="w">Conectar</span><p>Converse com quem já validou, errou e acertou no mercado de Maringá.</p></div>
+        <div class="passo"><span class="w">Escalar</span><p>Leve o que funcionou para vendas, processos e produto com o apoio da rede ACIM.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="encontros">
+    <div class="wrap enc">
+      <div>
+        <h2>Uma quarta por mês, das 19h às 21h.</h2>
+        <p class="lead">Próximo encontro: <strong id="next-date-enc">…</strong>, na ACIM Maringá.</p>
+        <ul class="dates" id="dates"></ul>
+        <p class="fine">Encontros presenciais, com todo o grupo, na ACIM. Cronograma sujeito a alterações.</p>
+        <div class="actions" style="margin-top:32px">
+          <a class="btn btn-primary" data-inscricao href="#">Inscrever-me</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="past-h">O que já aconteceu</h3>
+        <ul class="past" id="past"></ul>
+        <div class="poster">
+          <img src="https://placehold.co/1000x625/EEF0FF/2727D6?text=Cartaz+do+evento" alt="Cartaz do último evento do núcleo" width="1000" height="625" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="local" class="local">
+    <div class="wrap">
+      <div>
+        <h2>Na casa do empreendedor de Maringá.</h2>
+        <p class="lead">Os encontros acontecem presencialmente na ACIM Maringá, com eventos especiais no Auditório Ângelo Planas.</p>
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=ACIM+Maring%C3%A1" target="_blank" rel="noopener">Abrir no mapa</a>
+        <p class="addr">ACIM Maringá<br>Auditório Ângelo Planas<br>Maringá, PR</p>
+      </div>
+      <div class="map">
+        <img src="https://placehold.co/900x675/EEF0FF/2727D6?text=Mapa+da+ACIM" alt="Mapa com a localização da ACIM Maringá" width="900" height="675" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="membros">
+    <div class="wrap">
+      <h2>Empresas e pessoas do núcleo.</h2>
+      <h3 class="grp">Empresas</h3>
+      <p class="grp-sub">Conheça as empresas do grupo e os serviços que cada uma oferece.</p>
+      <div class="logos" id="emp-grid"></div>
+      <p class="more-link"><a class="btn btn-ghost" href="empresas.html">Ver todas as empresas</a></p>
+      <h3 class="grp">Pessoas</h3>
+      <div class="people" id="people-grid"></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Quanto tempo sua ideia vai ficar na gaveta?</h2>
+      <p>Entre para o núcleo e comece a validar com quem fala a sua língua. Inscrições pelo link.</p>
+      <div class="actions">
+        <a class="btn btn-primary" data-inscricao href="#">Garantir minha vaga</a>
+        <a class="btn btn-ghost" data-instagram href="#" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="data/content.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script src="js/network.js"></script>
+</body>
+</html>

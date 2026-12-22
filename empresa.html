@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Empresa | Núcleo Ideia em Ação</title>
+<meta name="description" content="Conheça as empresas do Núcleo Ideia em Ação, da ACIM Maringá, e solicite os serviços do grupo.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="site-header"></header>
+
+<main>
+  <section id="empresa" class="hero-co" style="border-top:0">
+    <div class="wrap">
+      <a class="back" href="empresas.html">Voltar para as empresas</a>
+      <div class="co-head">
+        <div class="badge"><img id="co-logo" src="https://placehold.co/400x400/EEF0FF/2727D6?text=Logo" alt="" width="400" height="400"></div>
+        <div>
+          <p class="seg" id="co-seg"></p>
+          <h1 id="co-nome">Carregando…</h1>
+          <p class="lead" id="co-resumo"></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#solicitar">Solicitar serviço</a>
+            <a class="btn btn-ghost" id="co-ig" href="#" target="_blank" rel="noopener" hidden>Instagram</a>
+            <a class="btn btn-ghost" id="co-site" href="#" target="_blank" rel="noopener" hidden>Site</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre">
+    <div class="wrap">
+      <h2>Sobre a empresa</h2>
+      <div id="co-sobre" style="margin-top:24px"></div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="wrap">
+      <h2>Portfólio de serviços</h2>
+      <div class="servicos" id="co-servicos"></div>
+    </div>
+  </section>
+
+  <section id="solicitar">
+    <div class="wrap">
+      <h2>Solicite um serviço</h2>
+      <p class="lead" style="margin-top:18px">Conte o que você precisa. Sua mensagem segue direto para a empresa pelo WhatsApp.</p>
+      <form class="form" id="form" novalidate>
+        <label>Seu nome<input name="nome" autocomplete="name" required></label>
+        <label>Seu WhatsApp<input name="fone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label>Serviço de interesse<select name="servico" id="f-servico"></select></label>
+        <label>Mensagem<textarea name="msg" placeholder="Conte rapidamente o que você precisa."></textarea></label>
+        <div class="actions"><button class="btn btn-primary" type="submit">Enviar pelo WhatsApp</button></div>
+        <p class="note" id="f-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="outras">
+    <div class="wrap">
+      <h2>Outras empresas do grupo</h2>
+      <div class="logos outras" id="co-outras"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="data/content.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/empresa.js"></script>
+</body>
+</html>

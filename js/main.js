@@ -23,8 +23,9 @@
   if (lista) {
     lista.innerHTML = cal.map(e => {
       const passou = e.d < hoje, eh = prox && e === prox;
-      const tag = eh ? "Próximo" : (e.nota || (passou ? "Realizado" : "19h às 21h"));
-      return `<li${passou ? ' class="done"' : ""}><span>Quarta, ${e.d.getDate()} ${MESES[e.d.getMonth()]} ${e.d.getFullYear()}</span><span${eh ? ' class="next"' : ""}>${tag}</span></li>`;
+      const tag = eh ? "Próximo encontro" : (e.nota || (passou ? "Realizado" : "19h às 21h"));
+      const cls = eh ? "next" : (passou ? "done" : "");
+      return `<li class="${cls}"><span class="d">${e.d.getDate()}</span><span class="m">${MESES_LONGO[e.d.getMonth()]}</span><span class="t">${tag}</span></li>`;
     }).join("");
   }
 
